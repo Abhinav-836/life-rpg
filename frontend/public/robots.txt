@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /app
+
+Sitemap: https://life-rpg-eight-rose.vercel.app/sitemap.xml
